@@ -1,0 +1,250 @@
+.customer-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7f5;
+  color: #222;
+}
+
+.customer-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 18px 8%;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.customer-topbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #244c3c;
+}
+
+.customer-topbar__badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #e9f0ec;
+  color: #244c3c;
+}
+
+.customer-topbar__nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.customer-topbar__nav a,
+.customer-topbar__logout {
+  font-size: 14px;
+  color: #333;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.customer-topbar__nav a:hover,
+.customer-topbar__logout:hover {
+  color: #244c3c;
+}
+
+.customer-main {
+  flex: 1;
+  padding: 48px 8%;
+}
+
+.customer-card {
+  max-width: 460px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #e4e8e4;
+  border-radius: 8px;
+  padding: 32px;
+}
+
+.customer-card h1 {
+  font-size: 26px;
+  color: #244c3c;
+  margin-bottom: 8px;
+}
+
+.customer-card__sub {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 22px;
+}
+
+.customer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.customer-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.customer-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.customer-field input,
+.customer-field select {
+  padding: 10px 12px;
+  border: 1px solid #d4dcd4;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+}
+
+.customer-btn {
+  padding: 11px 18px;
+  border-radius: 6px;
+  border: none;
+  background: #244c3c;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.customer-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.customer-btn--secondary {
+  background: #fff;
+  color: #244c3c;
+  border: 1px solid #244c3c;
+}
+
+.customer-alert {
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.customer-alert--error {
+  background: #fdecec;
+  color: #9e2a2b;
+  border: 1px solid #f5c2c2;
+}
+
+.customer-alert--success {
+  background: #eaf4ee;
+  color: #1f5c3a;
+  border: 1px solid #bfe0cc;
+}
+
+.customer-switch {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #555;
+  text-align: center;
+}
+
+.customer-switch a {
+  color: #244c3c;
+  font-weight: 600;
+}
+
+/* Dashboard */
+.customer-dashboard {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.customer-dashboard__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.customer-dashboard__header h1 {
+  font-size: 28px;
+  color: #244c3c;
+}
+
+.customer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.customer-panel {
+  background: #fff;
+  border: 1px solid #e4e8e4;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.customer-panel h2 {
+  font-size: 18px;
+  color: #244c3c;
+  margin-bottom: 14px;
+}
+
+.customer-uploads-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.customer-upload-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #e8ece8;
+  border-radius: 6px;
+  background: #fafbfa;
+  font-size: 13px;
+}
+
+.customer-upload-item strong {
+  display: block;
+  color: #222;
+}
+
+.customer-upload-item span {
+  color: #666;
+  font-size: 12px;
+}
+
+.customer-upload-delete {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #d9b4b4;
+  background: #fff;
+  color: #9e2a2b;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .customer-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,28 @@
+.home {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #f5f7f5;
+  padding: 40px 20px;
+}
+
+.home h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  color: #244c3c;
+}
+
+.home p {
+  font-size: 18px;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home h1 {
+    font-size: 30px;
+  }
+}

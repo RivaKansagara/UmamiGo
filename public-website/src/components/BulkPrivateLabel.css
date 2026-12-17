@@ -1,0 +1,11 @@
+.bulk-private-label {
+  min-height: 400px;
+  padding: 60px 8%;
+  background: #f5f7f5;
+  border-bottom: 1px solid #eee;
+}
+
+.bulk-private-label h2 {
+  font-size: 32px;
+  color: #244c3c;
+}
